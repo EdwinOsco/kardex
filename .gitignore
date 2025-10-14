@@ -1,0 +1,4 @@
+venv/
+kardex.db
+--pycache--/
+notas.txt
